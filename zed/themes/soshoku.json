@@ -213,7 +213,7 @@
           },
           "link_uri": {
             "color": "#2F5278",
-            "font_style": "underline"
+            "font_style": "normal"
           },
           "number": {
             "color": "#7F5110"
@@ -513,7 +513,7 @@
           },
           "link_uri": {
             "color": "#334B65",
-            "font_style": "underline"
+            "font_style": "normal"
           },
           "number": {
             "color": "#61431A"
@@ -603,6 +603,5 @@
         "version_control.ignored": "#55524E"
       }
     }
-  ],
-  "isUserGenerated": true
+  ]
 }

@@ -49,10 +49,10 @@ Every value, with RGB, HSL and measured contrast, is in [`palette.json`](palette
 Until it is published to the Zed extension registry, install it as a dev extension:
 
 1. Clone this repo.
-2. In Zed, run `zed: install dev extension` from the command palette and pick the cloned folder.
+2. In Zed, run `zed: install dev extension` from the command palette and pick the `zed` folder inside the clone.
 3. Open the theme selector (`cmd-k cmd-t`) and choose **Soshoku Washi** or **Soshoku Sumi**.
 
-Or copy `themes/soshoku.json` into `~/.config/zed/themes/`.
+Or copy `zed/themes/soshoku.json` into `~/.config/zed/themes/`.
 
 To follow macOS light and dark mode:
 
@@ -89,15 +89,17 @@ config.color_scheme = "Soshoku Sumi" -- or "Soshoku Washi"
 
 zsh, prompts and CLI tools pick their colors from the terminal's ANSI palette, so they follow whichever scheme WezTerm uses.
 
-## Building
+## Repository layout
 
-The Zed theme in `themes/soshoku.json` is the single source of truth. Every other port is generated from it:
+| Path | Contents |
+| --- | --- |
+| `zed/` | The Zed theme extension (ID `soshoku-theme`). This is the source of truth for every color. |
+| `vscode/` | VS Code extension with both themes. |
+| `wezterm/` | WezTerm color schemes. |
+| `palette.json` | Every pigment with hex, RGB, HSL and measured contrast. |
+| `docs/` | The live palette preview served on GitHub Pages. |
 
-```sh
-python3 scripts/build.py
-```
-
-This writes `palette.json`, `docs/palette.js` (the live preview), the VS Code themes and the WezTerm schemes, and prints the contrast of each pigment against its ground.
+When a color changes in `zed/themes/soshoku.json`, update the same value in the VS Code themes, the WezTerm schemes, `palette.json` and `docs/palette.js`.
 
 ## Design notes
 
