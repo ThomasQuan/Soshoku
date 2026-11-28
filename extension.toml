@@ -1,0 +1,7 @@
+id = "soshoku"
+name = "Soshoku"
+version = "0.1.0"
+schema_version = 1
+authors = ["Thomas Quan"]
+description = "Ink on paper for day and night reading: Washi (warm parchment) and Sumi (ash-gray paper)."
+repository = "https://github.com/ThomasQuan/Soshoku"

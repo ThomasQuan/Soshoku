@@ -1,0 +1,31 @@
+{
+  "name": "soshoku",
+  "displayName": "Soshoku",
+  "description": "Ink on paper for day and night reading: Washi (warm parchment) and Sumi (ash-gray paper), colored with traditional Japanese pigments.",
+  "version": "0.1.0",
+  "publisher": "ThomasQuan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThomasQuan/Soshoku"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Themes"],
+  "keywords": ["theme", "light", "paper", "washi", "japanese", "low contrast", "reading"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Soshoku Washi",
+        "uiTheme": "vs",
+        "path": "./themes/soshoku-washi-color-theme.json"
+      },
+      {
+        "label": "Soshoku Sumi",
+        "uiTheme": "vs",
+        "path": "./themes/soshoku-sumi-color-theme.json"
+      }
+    ]
+  }
+}
