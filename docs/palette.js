@@ -1,4 +1,3 @@
-// Soshoku palette data for the live preview. Keep in sync with zed/themes/soshoku.json.
 window.SOSHOKU = {
   "washi": {
     "name": "Soshoku Washi",

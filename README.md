@@ -46,13 +46,10 @@ Every value, with RGB, HSL and measured contrast, is in [`palette.json`](palette
 
 ### Zed
 
-Until it is published to the Zed extension registry, install it as a dev extension:
+1. Open `zed: extensions`, search for **Soshoku** and install it.
+2. Open the theme selector (`cmd-k cmd-t`) and choose **Soshoku Washi** or **Soshoku Sumi**.
 
-1. Clone this repo.
-2. In Zed, run `zed: install dev extension` from the command palette and pick the `zed` folder inside the clone.
-3. Open the theme selector (`cmd-k cmd-t`) and choose **Soshoku Washi** or **Soshoku Sumi**.
-
-Or copy `zed/themes/soshoku.json` into `~/.config/zed/themes/`.
+To install from source, run `zed: install dev extension` and pick the `zed` folder of this repo.
 
 To follow macOS light and dark mode:
 
@@ -84,7 +81,7 @@ cp wezterm/*.toml ~/.config/wezterm/colors/
 ```
 
 ```lua
-config.color_scheme = "Soshoku Sumi" -- or "Soshoku Washi"
+config.color_scheme = "Soshoku Sumi"
 ```
 
 zsh, prompts and CLI tools pick their colors from the terminal's ANSI palette, so they follow whichever scheme WezTerm uses.
@@ -93,20 +90,11 @@ zsh, prompts and CLI tools pick their colors from the terminal's ANSI palette, s
 
 | Path | Contents |
 | --- | --- |
-| `zed/` | The Zed theme extension (ID `soshoku-theme`). This is the source of truth for every color. |
+| `zed/` | The Zed theme extension (ID `soshoku-theme`). |
 | `vscode/` | VS Code extension with both themes. |
 | `wezterm/` | WezTerm color schemes. |
 | `palette.json` | Every pigment with hex, RGB, HSL and measured contrast. |
 | `docs/` | The live palette preview served on GitHub Pages. |
-
-When a color changes in `zed/themes/soshoku.json`, update the same value in the VS Code themes, the WezTerm schemes, `palette.json` and `docs/palette.js`.
-
-## Design notes
-
-- **Why not a dark theme at night?** What helps in a dark room is less light, not inverted colors. Light letters on a dark ground can bloom in a dim room, so Sumi keeps dark ink on paper and lowers the paper's brightness instead.
-- **Why gray at night?** A fully warm cream still reads as a glowing yellow page with the lights off. Sumi's paper is near-neutral with a faint warm tint, while selection and hover keep Washi's cream so highlights stay warm.
-- **Why is the Sumi selection so light?** It is set to the same brightness as the page and differs by hue alone, like a highlighter stroke. A darker selection would drop code colors below Zed's minimum highlight contrast, and Zed would then repaint them in a lighter color.
-- **Names.** Pigment names come from the traditional Japanese color vocabulary. The hex values are screen interpretations, not standards: traditional colors vary between sources.
 
 ## License
 
