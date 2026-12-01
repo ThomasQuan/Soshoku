@@ -1,16 +1,16 @@
 [colors]
-foreground = "#1F1D1B"
+foreground = "#403C37"
 background = "#BDBAB3"
 cursor_bg = "#6D3C33"
 cursor_border = "#6D3C33"
 cursor_fg = "#C6C3BC"
 selection_bg = "#CAB98F"
-selection_fg = "#1F1D1B"
+selection_fg = "#403C37"
 scrollbar_thumb = "#9B9891"
 split = "#9B9891"
 compose_cursor = "#6D3C33"
-ansi = ["#1F1D1B", "#6D3C33", "#3D4E32", "#61431A", "#334B65", "#5D4056", "#314F49", "#55524E"]
-brights = ["#3D3B38", "#84493E", "#4A5F3D", "#714F1E", "#38526F", "#724E69", "#3B6058", "#464441"]
+ansi = ["#403C37", "#944234", "#476236", "#7F5110", "#365D89", "#7C4B6F", "#34635A", "#55524E"]
+brights = ["#3D3B38", "#AB4C3C", "#557641", "#9A6213", "#3F6C9F", "#8F5780", "#3F776C", "#565350"]
 
 [colors.tab_bar]
 background = "#B4B1AA"
@@ -25,7 +25,7 @@ fg_color = "#55524E"
 
 [colors.tab_bar.inactive_tab_hover]
 bg_color = "#B4B1AA"
-fg_color = "#1F1D1B"
+fg_color = "#403C37"
 
 [colors.tab_bar.new_tab]
 bg_color = "#B4B1AA"

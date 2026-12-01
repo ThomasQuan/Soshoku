@@ -3,9 +3,9 @@
 Ink on paper for day and night reading. Soshoku is a pair of editor themes colored with traditional Japanese pigments instead of neon, built to stay readable from a sunlit window to a lights-off room without switching to a dark theme.
 
 - **Washi 和紙**: warm parchment (`#E8DEC8`) and soft sumi ink (`#2C2825`), for daylight.
-- **Sumi 墨**: the same page with the lamp turned down. Ash-gray paper (`#BDBAB3`) gives off a third less light, with deeper ink (`#1F1D1B`) to match.
+- **Sumi 墨**: the same page with the lamp turned down. Ash-gray paper (`#BDBAB3`) gives off a third less light, with brighter ink (`#403C37`) to match.
 
-No pure white, no pure black, and every color that carries meaning clears the 4.5:1 WCAG contrast minimum against its ground. Body text measures 10.9:1 in Washi and 8.7:1 in Sumi.
+No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WCAG contrast minimum; Sumi brightens its palette for dim-room reading, relaxing colored code to about 3.5:1. Body text measures 10.9:1 in Washi and 5.7:1 in Sumi.
 
 **[Live palette and preview →](https://thomasquan.github.io/Soshoku/)**
 
@@ -25,20 +25,22 @@ No pure white, no pure black, and every color that carries meaning clears the 4.
 
 | Pigment | Role | Washi | Sumi |
 | --- | --- | --- | --- |
-| Bengara 弁柄 | Accent, cursor, constants | `#9E4737` | `#6D3C33` |
-| Kuchiba 朽葉 | Numbers, attributes | `#7F5110` | `#61431A` |
-| Matsuba 松葉 | Strings | `#4C6A3A` | `#3D4E32` |
-| Rokushō 緑青 | Types, enums | `#35665C` | `#314F49` |
-| Ai 藍 | Functions, links | `#2F5278` | `#334B65` |
-| Fuji 藤 | Keywords | `#5F4A7C` | `#514363` |
-| Kakitsubata 杜若 | Escapes, preprocessor | `#7A4A6E` | `#5D4056` |
-| Ai-nezumi 藍鼠 | Properties | `#476069` | `#3D4C51` |
-| Sumi-iro 墨色 | Body text | `#2C2825` | `#1F1D1B` |
+| Bengara 弁柄 | Constants, tags, headings | `#9E4737` | `#944234` |
+| Kuchiba 朽葉 | Numbers, attributes | `#7F5110` | `#7F5110` |
+| Matsuba 松葉 | Strings | `#4C6A3A` | `#476236` |
+| Rokushō 緑青 | Types, enums | `#35665C` | `#34635A` |
+| Ai 藍 | Functions, links | `#2F5278` | `#365D89` |
+| Fuji 藤 | Keywords | `#5F4A7C` | `#675087` |
+| Kakitsubata 杜若 | Escapes, preprocessor | `#7A4A6E` | `#7C4B6F` |
+| Ai-nezumi 藍鼠 | Properties | `#476069` | `#465F67` |
+| Sumi-iro 墨色 | Body text | `#2C2825` | `#403C37` |
 | Hai-iro 灰色 | Comments, muted text | `#5F574D` | `#3D3B38` |
 | Usuzumi 薄墨 | Line numbers, hints | `#7A7164` | `#55524E` |
 | Kuchinashi 梔子 | Selection | `#D8C39E` | `#CAB98F` |
 | Ground | Editor background | `#E8DEC8` | `#BDBAB3` |
 | Chrome | Sidebar, tabs, status bar | `#DFD3BA` | `#B4B1AA` |
+
+In Sumi, the Bengara accent (cursor, links, focus borders) stays `#6D3C33`; only the constant/tag/heading syntax brightens to `#944234`.
 
 Every value, with RGB, HSL and measured contrast, is in [`palette.json`](palette.json).
 
