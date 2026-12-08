@@ -248,7 +248,7 @@
     "name": "Soshoku Sumi",
     "label": "Sumi",
     "kanji": "墨",
-    "blurb": "Ash-gray paper for a dim room",
+    "blurb": "Ash-gray paper for daybreak and sunset",
     "appearance": "light",
     "colors": [
       {
@@ -493,7 +493,7 @@
     "name": "Soshoku Ryū",
     "label": "Ryū",
     "kanji": "龍",
-    "blurb": "Kanagawa Dragon grounds, Soshoku ink",
+    "blurb": "Dark paper for a quiet room",
     "appearance": "dark",
     "colors": [
       {

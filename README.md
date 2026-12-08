@@ -2,13 +2,13 @@
 
 Ink on paper for day and night reading. Soshoku is a family of editor themes colored with traditional Japanese pigments instead of neon, built to stay readable from a sunlit window to a lights-off room.
 
-- **Washi 和紙**: warm parchment (`#E8DEC8`) and soft sumi ink (`#2C2825`), for daylight.
-- **Sumi 墨**: the same page with the lamp turned down. Ash-gray paper (`#BDBAB3`) gives off a third less light, with brighter ink (`#403C37`) to match.
-- **Ryū 龍**: inspired by wisteria at night in Kyoto. Kanagawa Dragon's grounds and chrome with Soshoku's text and syntax, for a familiar dark editor.
+- **Washi 和紙**: the cream reading tint of Japanese paper (`#E8DEC8`) with soft sumi ink (`#2C2825`), for daylight.
+- **Sumi 墨**: the grayscale version of Washi, for daybreak and sunset. Ash-gray paper (`#BDBAB3`) gives off a third less light than Washi, with brighter ink (`#403C37`) to match.
+- **Ryū 龍**: dark, paper-like ground inspired by the wisteria season in Japan, for a dark room.
 
-No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WCAG contrast minimum; Sumi brightens its palette for dim-room reading, relaxing colored code to about 3.5:1. Ryū keeps every Soshoku text and syntax color above 4.5:1 on Dragon's `#181616` ground. Body text measures 10.9:1 in Washi and 5.7:1 in Sumi.
+No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WCAG contrast minimum; Sumi brightens its palette for dim-room reading, relaxing colored code to about 3.5:1. Ryū keeps every text and syntax color above 4.5:1 on its `#181616` ground. Body text measures 10.9:1 in Washi and 5.7:1 in Sumi.
 
-**[Live palette and preview →](https://thomasquan.github.io/Soshoku/)**
+**[Live palette and preview →](https://thomasquan.github.io/Soshoku/)** · **[Read the story →](docs/blog.md)**
 
 ## Sumi
 
@@ -24,7 +24,7 @@ No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WC
 
 ## Ryū
 
-Kanagawa Dragon's grounds, chrome, diffs and diagnostics, with Soshoku's text and syntax. Screenshots coming soon.
+A dark paper ground inspired by the wisteria season in Japan. Screenshots coming soon.
 
 | Pigment         | Role                      | Ryū       |
 | --------------- | ------------------------- | --------- |
@@ -43,7 +43,7 @@ Kanagawa Dragon's grounds, chrome, diffs and diagnostics, with Soshoku's text an
 | Ground          | Editor background         | `#181616` |
 | Chrome          | Sidebar, tabs, status bar | `#12120f` |
 
-Tags use Kanagawa Dragon's surimiOrange `#FFA066`.
+Tags use a warm orange, `#FFA066`.
 
 ## Palette
 

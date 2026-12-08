@@ -1,7 +1,7 @@
 {
     "name": "soshoku",
     "displayName": "Soshoku",
-    "description": "Ink on paper for day and night reading: Washi (warm parchment), Sumi (ash-gray paper) and Ryū (Kanagawa Dragon grounds with Soshoku ink), colored with traditional Japanese pigments.",
+    "description": "Ink on paper for day and night reading: Washi (warm parchment), Sumi (ash-gray paper for daybreak and sunset) and Ryū (dark paper for a quiet room), colored with traditional Japanese pigments.",
     "version": "0.2.0",
     "publisher": "ThomasQuan",
     "license": "MIT",
