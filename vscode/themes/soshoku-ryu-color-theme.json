@@ -337,7 +337,7 @@
         "support.type.property-name"
       ],
       "settings": {
-        "foreground": "#A8A29A"
+        "foreground": "#9F94B8"
       }
     },
     {
@@ -457,7 +457,7 @@
     "enum": "#5FC2AE",
     "enumMember": "#5FC2AE",
     "typeParameter": "#5FC2AE",
-    "property": "#A8A29A",
+    "property": "#9F94B8",
     "parameter": "#E6E1D6",
     "variable": "#E6E1D6",
     "variable.readonly": "#F66151",

@@ -567,14 +567,14 @@ window.SOSHOKU = {
         "hsl": "hsl(352, 43%, 74%)"
       },
       {
-        "id": "rikyu",
-        "name": "Rikyū",
-        "kanji": "利休",
+        "id": "fujiiro",
+        "name": "Fujiiro",
+        "kanji": "藤色",
         "role": "Properties",
-        "hex": "#A8A29A",
-        "contrast": 7.12,
-        "rgb": "rgb(168, 162, 154)",
-        "hsl": "hsl(34, 7%, 63%)"
+        "hex": "#9F94B8",
+        "contrast": 6.35,
+        "rgb": "rgb(159, 148, 184)",
+        "hsl": "hsl(258, 20%, 65%)"
       },
       {
         "id": "sumi",
@@ -696,7 +696,7 @@ window.SOSHOKU = {
       "predictive": "#807870",
       "preproc": "#D9A0A8",
       "primary": "#E6E1D6",
-      "property": "#A8A29A",
+      "property": "#9F94B8",
       "punctuation": "#B8BFCB",
       "punctuation.bracket": "#B8BFCB",
       "punctuation.delimiter": "#B8BFCB",

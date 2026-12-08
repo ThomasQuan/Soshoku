@@ -4,7 +4,7 @@ Ink on paper for day and night reading. Soshoku is a family of editor themes col
 
 - **Washi 和紙**: warm parchment (`#E8DEC8`) and soft sumi ink (`#2C2825`), for daylight.
 - **Sumi 墨**: the same page with the lamp turned down. Ash-gray paper (`#BDBAB3`) gives off a third less light, with brighter ink (`#403C37`) to match.
-- **Ryū 龍**: Kanagawa Dragon's grounds and chrome with Soshoku's text and syntax, for a familiar dark editor.
+- **Ryū 龍**: inspired by wisteria at night in Kyoto. Kanagawa Dragon's grounds and chrome with Soshoku's text and syntax, for a familiar dark editor.
 
 No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WCAG contrast minimum; Sumi brightens its palette for dim-room reading, relaxing colored code to about 3.5:1. Ryū keeps every Soshoku text and syntax color above 4.5:1 on Dragon's `#181616` ground. Body text measures 10.9:1 in Washi and 5.7:1 in Sumi.
 
@@ -35,7 +35,7 @@ Kanagawa Dragon's grounds, chrome, diffs and diagnostics, with Soshoku's text an
 | Kihada 黄檗     | Functions, links          | `#D98A5B` |
 | Ukon 鬱金       | Keywords                  | `#E6C384` |
 | Sakura 桜       | Escapes, preprocessor     | `#D9A0A8` |
-| Rikyū 利休      | Properties                | `#A8A29A` |
+| Fujiiro 藤色    | Properties                | `#9F94B8` |
 | Sumi-iro 墨色   | Body text                 | `#E6E1D6` |
 | Hai-iro 灰色    | Comments, muted text      | `#9A948C` |
 | Usuzumi 薄墨    | Line numbers, hints       | `#807870` |
