@@ -24,49 +24,34 @@ No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WC
 
 ## Ryū
 
-A dark paper ground inspired by the wisteria season in Japan. Screenshots coming soon.
-
-| Pigment         | Role                      | Ryū       |
-| --------------- | ------------------------- | --------- |
-| Bengara 弁柄    | Constants, tags, headings | `#F66151` |
-| Kuchiba 朽葉    | Numbers, attributes       | `#D9A24E` |
-| Matsuba 松葉    | Strings                   | `#8FBF6A` |
-| Rokushō 緑青    | Types, enums              | `#5FC2AE` |
-| Kihada 黄檗     | Functions, links          | `#D98A5B` |
-| Ukon 鬱金       | Keywords                  | `#E6C384` |
-| Sakura 桜       | Escapes, preprocessor     | `#D9A0A8` |
-| Fujiiro 藤色    | Properties                | `#9F94B8` |
-| Sumi-iro 墨色   | Body text                 | `#E6E1D6` |
-| Hai-iro 灰色    | Comments, muted text      | `#9A948C` |
-| Usuzumi 薄墨    | Line numbers, hints       | `#807870` |
-| Kuchinashi 梔子 | Selection                 | `#393836` |
-| Ground          | Editor background         | `#181616` |
-| Chrome          | Sidebar, tabs, status bar | `#12120f` |
-
-Tags use a warm orange, `#FFA066`.
+| Code                                                              | Git diff                                                         |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------- |
+| ![Soshoku Ryu in Zed, Go source](assets/screenshots/ryu-code.png) | ![Soshoku Ryu in Zed, git diff](assets/screenshots/ryu-diff.png) |
 
 ## Palette
 
-| Pigment          | Role                      | Washi     | Sumi      |
-| ---------------- | ------------------------- | --------- | --------- |
-| Bengara 弁柄     | Constants, tags, headings | `#9E4737` | `#944234` |
-| Kuchiba 朽葉     | Numbers, attributes       | `#7F5110` | `#7F5110` |
-| Matsuba 松葉     | Strings                   | `#4C6A3A` | `#476236` |
-| Rokushō 緑青     | Types, enums              | `#35665C` | `#34635A` |
-| Ai 藍            | Functions, links          | `#2F5278` | `#365D89` |
-| Fuji 藤          | Keywords                  | `#5F4A7C` | `#675087` |
-| Kakitsubata 杜若 | Escapes, preprocessor     | `#7A4A6E` | `#7C4B6F` |
-| Ai-nezumi 藍鼠   | Properties                | `#476069` | `#465F67` |
-| Sumi-iro 墨色    | Body text                 | `#2C2825` | `#403C37` |
-| Hai-iro 灰色     | Comments, muted text      | `#5F574D` | `#3D3B38` |
-| Usuzumi 薄墨     | Line numbers, hints       | `#7A7164` | `#55524E` |
-| Kuchinashi 梔子  | Selection                 | `#D8C39E` | `#CAB98F` |
-| Ground           | Editor background         | `#E8DEC8` | `#BDBAB3` |
-| Chrome           | Sidebar, tabs, status bar | `#DFD3BA` | `#B4B1AA` |
+| Pigment          | Role                      | Washi     | Sumi      | Ryū       |
+| ---------------- | ------------------------- | --------- | --------- | --------- |
+| Bengara 弁柄     | Constants, tags, headings | `#9E4737` | `#944234` | `#F66151` |
+| Kuchiba 朽葉     | Numbers, attributes       | `#7F5110` | `#7F5110` | `#D9A24E` |
+| Matsuba 松葉     | Strings                   | `#4C6A3A` | `#476236` | `#8FBF6A` |
+| Rokushō 緑青     | Types, enums              | `#35665C` | `#34635A` | `#5FC2AE` |
+| Ai 藍            | Functions, links          | `#2F5278` | `#365D89` | `#D98A5B` |
+| Fuji 藤          | Keywords                  | `#5F4A7C` | `#675087` | `#E6C384` |
+| Kakitsubata 杜若 | Escapes, preprocessor     | `#7A4A6E` | `#7C4B6F` | `#D9A0A8` |
+| Ai-nezumi 藍鼠   | Properties                | `#476069` | `#465F67` | `#9F94B8` |
+| Sumi-iro 墨色    | Body text                 | `#2C2825` | `#403C37` | `#E6E1D6` |
+| Hai-iro 灰色     | Comments, muted text      | `#5F574D` | `#3D3B38` | `#9A948C` |
+| Usuzumi 薄墨     | Line numbers, hints       | `#7A7164` | `#55524E` | `#807870` |
+| Kuchinashi 梔子  | Selection                 | `#D8C39E` | `#CAB98F` | `#393836` |
+| Ground           | Editor background         | `#E8DEC8` | `#BDBAB3` | `#181616` |
+| Chrome           | Sidebar, tabs, status bar | `#DFD3BA` | `#B4B1AA` | `#12120f` |
 
 In Sumi, the Bengara accent (cursor, links, focus borders) stays `#6D3C33`; only the constant/tag/heading syntax brightens to `#944234`.
 
 Every value, with RGB, HSL and measured contrast, is in [`palette.json`](palette.json).
+
+Ryū uses Kihada 黄檗 for functions and links, Ukon 鬱金 for keywords, Sakura 桜 for escapes and preprocessor, and Fujiiro 藤色 for properties. Tags use a warm orange, `#FFA066`.
 
 ## Install
 
