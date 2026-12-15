@@ -1,20 +1,20 @@
+(This gonna be in the blog someday for now, it is a draft blog that is publicly visible.)
+
 # Soshoku: an editor palette that reads like paper
 
-Nov 27, 2026 · Thomas Quan
-
-I built Soshoku (素色) so my editor stays calm from sunrise to a dark room. It is a family of 3 themes. Each theme matches one moment of the day. All 3 use traditional Japanese pigment colors instead of neon.
-
-| Theme | Kanji | Moment | Ground |
-| --- | --- | --- | --- |
-| Washi | 和紙 | Daylight | `#E8DEC8` |
-| Sumi | 墨 | Daybreak and sunset | `#BDBAB3` |
-| Ryū | 龍 | Dark room | `#181616` |
+| Theme | Kanji | Moment                 | Ground    |
+| ----- | ----- | ---------------------- | --------- |
+| Washi | 和紙  | Daylight, Bright Light | `#E8DEC8` |
+| Sumi  | 墨    | Daybreak, sunset       | `#BDBAB3` |
+| Ryū   | 龍    | Dark room              | `#181616` |
 
 The themes exist for Zed, VS Code and WezTerm. (Source: `README.md`)
 
 ## Why I wanted this
 
-I read code for many hours each day. Most editor themes give me two choices: a bright light theme or a black dark theme. Both have a cost.
+I built Soshoku (素色) as a theme where you can actually switch from light and dark as time goes by seamlessly.
+
+My workspace involve bright white light environment, daylight environment and pitch black dark environment. Using just a regular black theme (like catpucchino or Dracular) wouldn't cut it as colours would get blend into each other in certain condition. For example, when I was using Catpucchino Mocha, the purple/white/blue would sometime merge into one when I'm working at harsh daylight. Soshoku family theme help to ease that in a sense when you are working in all 3 condition (bright white light, harsh daylight, and dark environment).
 
 - **Glare.** Pure white (`#FFFFFF`) is the brightest object in a dim room. It fights the room.
 - **Harsh edges.** Pure black text on pure white gives the strongest edge contrast possible. People often call the effect halation, a glow around the letters. It is widely reported as tiring, but I did not test it. (Source: not verified)
@@ -24,25 +24,19 @@ My goal was one palette family that avoids both extremes. The rule is simple: no
 
 ## The idea: paper and ink
 
-Japanese books and notebooks use cream paper with soft dark ink. The page is matte, so it does not glare. The ink is not fully black, so the edges stay gentle. I wanted my editor to feel like that page.
+Japanese manga,comic book alike back in the day and now have this retro like paper colour with soft dark ink which makes reading things very gentle. I wanted my editor to feel that way, where I can read things gently without the harsh glare, eges, or bloom from text.
 
-Three Japanese words carry the whole idea:
+After some research, three Japanese words carry the whole idea:
 
 - **Washi (和紙)** is traditional Japanese paper. Its natural color is a warm cream.
 - **Sumi (墨)** is ink made from soot. It is a soft charcoal, not black.
 - **Soshoku (素色)** is the name of the family. I read it as a plain, undecorated color. The word is more often used that way than as "raw fiber". (Source: my guess, not checked against a Japanese color reference)
 
-## Washi: the cream reading tint
+## Washi: the retro reading tint
 
-Washi is the daylight theme. The ground is a cream, `#E8DEC8`, close to the tint of natural washi. The text is sumi ink, `#2C2825`.
+Washi is the daylight theme for when I'm working in the morning till noon. The ground is a cream, `#E8DEC8`, close to the tint of natural washi. The text is sumi ink, `#2C2825`.
 
 Use it when the room is bright. A sunlit desk, a cafe window or an office all work.
-
-The numbers, calculated from the hex values (Source: `palette.json`):
-
-- Body text contrast is 10.93:1. This is above the 7:1 AAA level, the strictest level of WCAG (Web Content Accessibility Guidelines).
-- Every colored code token clears 4.5:1, the WCAG AA minimum for normal text. One exception is the line numbers at 3.59:1. They are reference marks, so I made them quieter on purpose.
-- The ground has a relative luminance of 0.74. White has 1.0. The page emits about 26% less light than white. Relative luminance is a calculated brightness value and is not the same as perceived brightness.
 
 ## Sumi: the grayscale page for daybreak and sunset
 
@@ -50,24 +44,13 @@ Sumi is Washi with the color taken out. It is the same page in ash-gray paper, `
 
 Use it at daybreak and at sunset. The light is soft at those times, and the cream of Washi starts to feel too warm and too bright. Gray paper sits quietly in that light.
 
-### What changed from Washi
-
-- **Less light.** The ground has a luminance of 0.49. That is 33% below the Washi ground and 51% below white.
-- **Less yellow.** At full warmth the cream seemed to glow in a dim room. A near-neutral gray with a faint warm tint reads like ash-toned paper.
-- **Warm selection.** Selection and hover keep a dimmed cream, so a selected line looks like a highlighter stroke on gray paper. A selection that is only darker would push code colors below the minimum highlight contrast of Zed. Zed would then repaint the text. (Source: my own testing in Zed)
-- **Brighter pigments.** Every code color keeps its hue but moves toward the Washi value.
-
-### The trade-off I accepted
-
-Colored code in Sumi measures about 3.5:1, not 4.5:1. Body text is 5.65:1. I accepted lower contrast on colors so they stay clear and do not turn muddy on gray. (Source: `palette.json`)
-
-### What I tried and dropped
-
-1. **Dusk, `#C2B9A8`.** Half-desaturated cream. It still read as yellow.
-2. **Hanshi, `#C8C5BE`.** A near-monochrome e-reader page. It was calm, but the code roles were too hard to tell apart.
-3. **Three dark grounds** from traditional darks: Keshizumi `#242220`, Kon `#1D2130` and Kurotobi `#2A221F`. All were readable, but a dimmed page fit the idea better than a dark theme.
+When you are reading in Sumi, it might feel faded but that is the intention when viewing codes at daybreak or sunset or low light room. It reduces your eyes strain and need to focus much.
 
 ## Ryū: the dark paper of the wisteria season
+
+This was an after thought when I drafted this theme, I try washi and sumi for day and night work but found it to be still a bit harsh in certain condition (pitch back enviroment).
+
+The question here becomes how do you make white and black not look
 
 Ryū is the dark room theme. The ground is `#181616`. It is a dark paper tone, not a flat black.
 
@@ -81,20 +64,20 @@ My first choice for property keys was gray, `#A8A29A`. It blended into the groun
 
 ### Colors
 
-| Role | Pigment | Hex | Contrast |
-| --- | --- | --- | --- |
-| Body text | Sumi-iro 墨色 | `#E6E1D6` | 13.82:1 |
-| Comments, muted text | Hai-iro 灰色 | `#9A948C` | 6.00:1 |
-| Keywords | Ukon 鬱金 | `#E6C384` | 10.73:1 |
-| Tags | Warm orange | `#FFA066` | not in `palette.json` |
-| Functions, links | Kihada 黄檗 | `#D98A5B` | 6.64:1 |
-| Types | Rokushō 緑青 | `#5FC2AE` | 8.42:1 |
-| Strings | Matsuba 松葉 | `#8FBF6A` | 8.44:1 |
-| Numbers | Kuchiba 朽葉 | `#D9A24E` | 7.92:1 |
-| Constants | Bengara 弁柄 | `#F66151` | 5.79:1 |
-| Escapes | Sakura 桜 | `#D9A0A8` | 8.19:1 |
-| Properties | Fujiiro 藤色 | `#9F94B8` | 6.35:1 |
-| Line numbers, hints | Usuzumi 薄墨 | `#807870` | 4.15:1 |
+| Role                 | Pigment       | Hex       | Contrast              |
+| -------------------- | ------------- | --------- | --------------------- |
+| Body text            | Sumi-iro 墨色 | `#E6E1D6` | 13.82:1               |
+| Comments, muted text | Hai-iro 灰色  | `#9A948C` | 6.00:1                |
+| Keywords             | Ukon 鬱金     | `#E6C384` | 10.73:1               |
+| Tags                 | Warm orange   | `#FFA066` | not in `palette.json` |
+| Functions, links     | Kihada 黄檗   | `#D98A5B` | 6.64:1                |
+| Types                | Rokushō 緑青  | `#5FC2AE` | 8.42:1                |
+| Strings              | Matsuba 松葉  | `#8FBF6A` | 8.44:1                |
+| Numbers              | Kuchiba 朽葉  | `#D9A24E` | 7.92:1                |
+| Constants            | Bengara 弁柄  | `#F66151` | 5.79:1                |
+| Escapes              | Sakura 桜     | `#D9A0A8` | 8.19:1                |
+| Properties           | Fujiiro 藤色  | `#9F94B8` | 6.35:1                |
+| Line numbers, hints  | Usuzumi 薄墨  | `#807870` | 4.15:1                |
 
 Every text and syntax color clears 4.5:1 except line numbers and hints. Those stay faint on purpose. (Source: `palette.json`)
 
@@ -115,14 +98,14 @@ The palette came from 6 steps. I started with AI search answers for Japanese pap
 
 Both research rounds were AI search answers. I did not verify them against outside sources. I recalculated every number that comes from a hex value. (Source: `palette.json`)
 
-| Claim | Status | How I say it |
-| --- | --- | --- |
-| Warm tones reduce eye fatigue | Overstated. Reviews of blue-light filtering have not found clear evidence. (Source: not verified) | Gentler and lower glare. I do not say it prevents strain. |
-| The page is about 20% dimmer than white | Measured. It is 26% for Washi. | I quote 26%. |
-| Body text on Washi has 11.4:1 contrast | Measured. The real value is 10.93:1. | I quote 10.93:1. |
-| Pure black on white causes halation | Plausible and widely reported. Not tested. | A design choice, not a finding. |
-| Kuchinashi is a soft gardenia tint | Adapted. The traditional dye is a stronger yellow. | Inspired by kuchinashi. |
-| Hex values for traditional colors | Screen approximations. Sources differ. | Suggested screen values, not standards. |
+| Claim                                   | Status                                                                                            | How I say it                                              |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Warm tones reduce eye fatigue           | Overstated. Reviews of blue-light filtering have not found clear evidence. (Source: not verified) | Gentler and lower glare. I do not say it prevents strain. |
+| The page is about 20% dimmer than white | Measured. It is 26% for Washi.                                                                    | I quote 26%.                                              |
+| Body text on Washi has 11.4:1 contrast  | Measured. The real value is 10.93:1.                                                              | I quote 10.93:1.                                          |
+| Pure black on white causes halation     | Plausible and widely reported. Not tested.                                                        | A design choice, not a finding.                           |
+| Kuchinashi is a soft gardenia tint      | Adapted. The traditional dye is a stronger yellow.                                                | Inspired by kuchinashi.                                   |
+| Hex values for traditional colors       | Screen approximations. Sources differ.                                                            | Suggested screen values, not standards.                   |
 
 What holds firm: no pure white, no pure black, a matte warm ground, measured contrast on text, and names from real Japanese color traditions.
 

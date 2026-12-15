@@ -6,7 +6,7 @@ Ink on paper for day and night reading. Soshoku is a family of editor themes col
 - **Sumi 墨**: the grayscale version of Washi, for daybreak and sunset. Ash-gray paper (`#BDBAB3`) gives off a third less light than Washi, with brighter ink (`#403C37`) to match.
 - **Ryū 龍**: dark, paper-like ground inspired by the wisteria season in Japan, for a dark room.
 
-No pure white, no pure black. Washi keeps every colored token above the 4.5:1 WCAG contrast minimum; Sumi brightens its palette for dim-room reading, relaxing colored code to about 3.5:1. Ryū keeps every text and syntax color above 4.5:1 on its `#181616` ground. Body text measures 10.9:1 in Washi and 5.7:1 in Sumi.
+Don't really like the purple tint from Cappuchino and Dark Grey theme from VSCode, Dracula make me want to stare into the void and generally just don't like the blue from Nord :( so I drafted one with cream yellow tint from manga paper and went from there. Ryu came as a dark theme alternative for when I want to read code in a dark room. Base on dark red tone #181616 in Kyoto.
 
 **[Live palette and preview →](https://thomasquan.github.io/Soshoku/)** · **[Read the story →](docs/blog.md)**
 
@@ -114,6 +114,10 @@ vim.cmd.colorscheme 'soshoku-ryu'
 | `wezterm/`     | WezTerm color schemes.                                  |
 | `palette.json` | Every pigment with hex, RGB, HSL and measured contrast. |
 | `docs/`        | The live palette preview served on GitHub Pages.        |
+
+## AI Disclaimer
+
+Wanted to throw a disclaimer that the Colour contrast discovery, static page, and original writing where AI generated to speed up the research and development. All revision afterward are hand review and edited to fit the narrative of the colour pallete.
 
 ## License
 
