@@ -1,66 +1,118 @@
-# Soshoku 素色
+<h1 align="center">Soshoku 素色</h1>
 
-Ink on paper for day and night reading. Soshoku is a family of editor themes colored with traditional Japanese pigments instead of neon, built to stay readable from a sunlit window to a lights-off room.
+<p align="center">
+  Ink on paper. Three themes for daylight, dusk, and lights-off coding.
+</p>
 
-- **Washi 和紙**: the cream reading tint of Japanese paper (`#E8DEC8`) with soft sumi ink (`#2C2825`), for daylight.
-- **Sumi 墨**: the grayscale version of Washi, for daybreak and sunset. Ash-gray paper (`#BDBAB3`) gives off a third less light than Washi, with brighter ink (`#403C37`) to match.
-- **Ryū 龍**: dark, paper-like ground inspired by the wisteria season in Japan, for a dark room.
+<p align="center">
+  <a href="https://thomasquan.github.io/Soshoku/">Live preview</a>
+  ·
+  <a href="#themes">Themes</a>
+  ·
+  <a href="#palette">Palette</a>
+  ·
+  <a href="#install">Install</a>
+</p>
 
-Don't really like the purple tint from Cappuchino and Dark Grey theme from VSCode, Dracula make me want to stare into the void and generally just don't like the blue from Nord :( so I drafted one with cream yellow tint from manga paper and went from there. Ryu came as a dark theme alternative for when I want to read code in a dark room. Base on dark red tone #181616 in Kyoto.
+Inspired by the yellow-tinted pages of books and manga I read in the early 2000s. Warm paper, soft dark ink, and that slightly faded look. I wanted my editor to feel a bit like that.
 
-**[Live palette and preview →](https://thomasquan.github.io/Soshoku/)** · **[Read the story →](docs/blog.md)**
+Catppuccin felt too purple for me, Nord too blue, and Dracula felt like staring into the void. Pure black was not what I wanted either. So I started with manga paper and went from there.
 
-## Sumi
+**Washi** came first for daylight. **Sumi** followed when I wanted something less bright around sunrise and sunset. **Ryū** came last, because even gray paper was too much with the lights off.
 
-| Code                                                                | Git diff                                                           |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| ![Soshoku Sumi in Zed, Go source](assets/screenshots/sumi-code.png) | ![Soshoku Sumi in Zed, git diff](assets/screenshots/sumi-diff.png) |
+Available for **Zed**, **VS Code**, and **WezTerm**, with **Ryū for Neovim**.
 
-## Washi
+## Themes
 
-| Code                                                                  | Git diff                                                             |
-| --------------------------------------------------------------------- | -------------------------------------------------------------------- |
+### Washi 和紙
+
+**Cream paper · soft ink · daylight**
+
+The one that started it all. A yellow-tinted page with earthy reds, pine greens, indigo, and muted purple. This is what I use near a bright window or under office lights.
+
+Paper `#E8DEC8` · Ink `#2C2825`
+
+| Code | Git diff |
+| --- | --- |
 | ![Soshoku Washi in Zed, Go source](assets/screenshots/washi-code.png) | ![Soshoku Washi in Zed, git diff](assets/screenshots/washi-diff.png) |
 
-## Ryū
+### Sumi 墨
 
-| Code                                                              | Git diff                                                         |
-| ----------------------------------------------------------------- | ---------------------------------------------------------------- |
-| ![Soshoku Ryu in Zed, Go source](assets/screenshots/ryu-code.png) | ![Soshoku Ryu in Zed, git diff](assets/screenshots/ryu-diff.png) |
+**Ash-gray paper · softer color · daybreak and sunset**
+
+Washi, with the yellow taken out of the page. The same pigment family on a gray background, for when the cream starts feeling too bright.
+
+It looks a little faded. That is the point.
+
+Paper `#BDBAB3` · Ink `#403C37`
+
+| Code | Git diff |
+| --- | --- |
+| ![Soshoku Sumi in Zed, Go source](assets/screenshots/sumi-code.png) | ![Soshoku Sumi in Zed, git diff](assets/screenshots/sumi-diff.png) |
+
+### Ryū 龍
+
+**Dark red-gray · warm ink · lights off**
+
+The late addition. I tried making Washi and Sumi work at night, but eventually wanted a proper dark theme.
+
+Ryū starts with a near-black, red-tinted background rather than pure black. Orange, gold, green, and a little muted lavender give it a warmer feel.
+
+Paper `#181616` · Ink `#E6E1D6`
+
+| Code | Git diff |
+| --- | --- |
+| ![Soshoku Ryū in Zed, Go source](assets/screenshots/ryu-code.png) | ![Soshoku Ryū in Zed, git diff](assets/screenshots/ryu-diff.png) |
 
 ## Palette
 
-| Pigment          | Role                      | Washi     | Sumi      | Ryū       |
-| ---------------- | ------------------------- | --------- | --------- | --------- |
-| Bengara 弁柄     | Constants, tags, headings | `#9E4737` | `#944234` | `#F66151` |
-| Kuchiba 朽葉     | Numbers, attributes       | `#7F5110` | `#7F5110` | `#D9A24E` |
-| Matsuba 松葉     | Strings                   | `#4C6A3A` | `#476236` | `#8FBF6A` |
-| Rokushō 緑青     | Types, enums              | `#35665C` | `#34635A` | `#5FC2AE` |
-| Ai 藍            | Functions, links          | `#2F5278` | `#365D89` | `#D98A5B` |
-| Fuji 藤          | Keywords                  | `#5F4A7C` | `#675087` | `#E6C384` |
-| Kakitsubata 杜若 | Escapes, preprocessor     | `#7A4A6E` | `#7C4B6F` | `#D9A0A8` |
-| Ai-nezumi 藍鼠   | Properties                | `#476069` | `#465F67` | `#9F94B8` |
-| Sumi-iro 墨色    | Body text                 | `#2C2825` | `#403C37` | `#E6E1D6` |
-| Hai-iro 灰色     | Comments, muted text      | `#5F574D` | `#3D3B38` | `#9A948C` |
-| Usuzumi 薄墨     | Line numbers, hints       | `#7A7164` | `#55524E` | `#807870` |
-| Kuchinashi 梔子  | Selection                 | `#D8C39E` | `#CAB98F` | `#393836` |
-| Ground           | Editor background         | `#E8DEC8` | `#BDBAB3` | `#181616` |
-| Chrome           | Sidebar, tabs, status bar | `#DFD3BA` | `#B4B1AA` | `#12120f` |
+Colors inspired by Japanese pigments, paper, and ink. These are screen interpretations, not exact reproductions of traditional dyes.
 
-In Sumi, the Bengara accent (cursor, links, focus borders) stays `#6D3C33`; only the constant/tag/heading syntax brightens to `#944234`.
+Washi and Sumi share Bengara red, Kuchiba ochre, Matsuba green, Rokushō green-blue, Ai indigo, and Fuji purple.
 
-Every value, with RGB, HSL and measured contrast, is in [`palette.json`](palette.json).
+Ryū keeps the reds and greens, with Kihada for functions, Ukon for keywords, Sakura for escapes, and Fujiiro for properties.
 
-Ryū uses Kihada 黄檗 for functions and links, Ukon 鬱金 for keywords, Sakura 桜 for escapes and preprocessor, and Fujiiro 藤色 for properties. Tags use a warm orange, `#FFA066`.
+<details>
+<summary><b>View pigment names and hex values</b></summary>
+
+| Pigment / role | Washi | Sumi | Ryū |
+| --- | --- | --- | --- |
+| Bengara 弁柄 · constants | `#9E4737` | `#944234` | `#F66151` |
+| Kuchiba 朽葉 · numbers | `#7F5110` | `#7F5110` | `#D9A24E` |
+| Matsuba 松葉 · strings | `#4C6A3A` | `#476236` | `#8FBF6A` |
+| Rokushō 緑青 · types | `#35665C` | `#34635A` | `#5FC2AE` |
+| Ai 藍 · functions | `#2F5278` | `#365D89` | — |
+| Kihada 黄檗 · functions | — | — | `#D98A5B` |
+| Fuji 藤 · keywords | `#5F4A7C` | `#675087` | — |
+| Ukon 鬱金 · keywords | — | — | `#E6C384` |
+| Kakitsubata 杜若 · escapes | `#7A4A6E` | `#7C4B6F` | — |
+| Sakura 桜 · escapes | — | — | `#D9A0A8` |
+| Ai-nezumi 藍鼠 · properties | `#476069` | `#465F67` | — |
+| Fujiiro 藤色 · properties | — | — | `#9F94B8` |
+| Sumi-iro 墨色 · body text | `#2C2825` | `#403C37` | `#E6E1D6` |
+| Hai-iro 灰色 · comments | `#5F574D` | `#3D3B38` | `#9A948C` |
+| Usuzumi 薄墨 · line numbers, hints | `#7A7164` | `#55524E` | `#807870` |
+| Selection · Kuchinashi-inspired in Washi and Sumi | `#D8C39E` | `#CAB98F` | `#393836` |
+| Editor background | `#E8DEC8` | `#BDBAB3` | `#181616` |
+| Sidebar, tabs, status bar | `#DFD3BA` | `#B4B1AA` | `#12120f` |
+
+Washi and Sumi use Bengara for tags and headings too. Ryū uses a separate warm orange, `#FFA066`, for tags.
+
+Sumi keeps a darker Bengara, `#6D3C33`, for the cursor, links, and focus borders.
+
+</details>
+
+The full palette lives in [`palette.json`](palette.json). For a visual version, open the [live preview](https://thomasquan.github.io/Soshoku/).
 
 ## Install
 
 ### Zed
 
-1. Open `zed: extensions`, search for **Soshoku** and install it.
-2. Open the theme selector (`cmd-k cmd-t`) and choose **Soshoku Washi**, **Soshoku Sumi** or **Soshoku Ryū**.
+1. Open `zed: extensions`, search for **Soshoku**, and install it.
+2. Open the theme selector (`cmd-k cmd-t`).
+3. Pick **Soshoku Washi**, **Soshoku Sumi**, or **Soshoku Ryū**.
 
-To install from source, run `zed: install dev extension` and pick the `zed` folder of this repo.
+For a source installation, run `zed: install dev extension` and select the `zed` folder.
 
 To follow macOS light and dark mode:
 
@@ -72,52 +124,56 @@ To follow macOS light and dark mode:
 }
 ```
 
+Switch to Sumi manually when you want the gray page.
+
 ### VS Code
 
-Copy the `vscode` folder into your extensions directory and reload:
+Copy the `vscode` folder into your extensions directory:
 
 ```sh
 cp -r vscode ~/.vscode/extensions/thomasquan.soshoku-0.2.0
 ```
 
-Then pick **Soshoku Washi**, **Soshoku Sumi** or **Soshoku Ryū** under _Preferences: Color Theme_. To build a `.vsix` instead, run `npx @vscode/vsce package` inside `vscode/`.
+Reload VS Code, then pick **Soshoku Washi**, **Soshoku Sumi**, or **Soshoku Ryū** under **Preferences: Color Theme**.
+
+To build a `.vsix` package instead, run this inside `vscode/`:
+
+```sh
+npx @vscode/vsce package
+```
 
 ### WezTerm
 
-Copy the schemes into WezTerm's color directory and select one:
+Copy the schemes into your colors directory:
 
 ```sh
 mkdir -p ~/.config/wezterm/colors
 cp wezterm/*.toml ~/.config/wezterm/colors/
 ```
 
+Then choose one in your WezTerm configuration:
+
 ```lua
 config.color_scheme = "Soshoku Ryū"
 ```
 
-zsh, prompts and CLI tools pick their colors from the terminal's ANSI palette, so they follow whichever scheme WezTerm uses.
+Use `"Soshoku Washi"` or `"Soshoku Sumi"` for the light variants.
+
+Prompts and command-line tools that use the terminal palette follow the selected scheme.
 
 ### Neovim
 
-The colorscheme lives in [ThomasQuan/kickstart.nvim](https://github.com/ThomasQuan/kickstart.nvim) as `colors/soshoku-ryu.lua`. Copy it into your Neovim `colors/` directory and select it:
+Ryū lives in [ThomasQuan/kickstart.nvim](https://github.com/ThomasQuan/kickstart.nvim) as `colors/soshoku-ryu.lua`.
+
+Copy it into your Neovim `colors/` directory, then select it:
 
 ```lua
 vim.cmd.colorscheme 'soshoku-ryu'
 ```
 
-## Repository layout
+## AI disclaimer
 
-| Path           | Contents                                                |
-| -------------- | ------------------------------------------------------- |
-| `zed/`         | The Zed theme extension (ID `soshoku-theme`).           |
-| `vscode/`      | VS Code extension with all three themes.                |
-| `wezterm/`     | WezTerm color schemes.                                  |
-| `palette.json` | Every pigment with hex, RGB, HSL and measured contrast. |
-| `docs/`        | The live palette preview served on GitHub Pages.        |
-
-## AI Disclaimer
-
-Wanted to throw a disclaimer that the Colour contrast discovery, static page, and original writing where AI generated to speed up the research and development. All revision afterward are hand review and edited to fit the narrative of the colour pallete.
+AI helped with the initial color research, preview page, and original writing. I reviewed and edited the results by hand to fit the palette and my own experience using it.
 
 ## License
 
